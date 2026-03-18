@@ -1,0 +1,14 @@
+{
+  "source_directories": [
+    "."
+  ],
+  "search_path": [
+    "/Users/s0d0i2k/Library/Python/3.14/lib/python/site-packages",
+    "/opt/homebrew/lib/python3.14/site-packages"
+  ],
+  "exclude": [
+    ".git/.*",
+    "__pycache__/.*"
+  ],
+  "strict": false
+}
